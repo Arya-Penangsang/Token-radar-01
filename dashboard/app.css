@@ -124,6 +124,22 @@ tbody tr[data-selected="true"] { background: color-mix(in srgb, var(--accent) 8%
 .detail-head > div { min-width: 0; }
 .detail-head .sub { overflow-wrap: anywhere; }
 .close { flex: none; min-width: 32px; min-height: 32px; padding: 0 var(--step-2); white-space: nowrap; border: 1px solid var(--border); border-radius: var(--radius-control); background: var(--surface); }
+/* Evidence first: the fitted model and its tests, before the ranking. */
+.evidence { margin-bottom: var(--step-4); padding: var(--step-5); display: grid; gap: var(--step-3); }
+.evidence-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--step-4); }
+.evidence-card { border: 1px solid var(--border); border-radius: var(--radius-control); padding: var(--step-4); display: grid; gap: var(--step-2); align-content: start; }
+.evidence-card h3 { font-size: 14px; }
+.evidence-card p { font-size: 13px; color: var(--muted); }
+.evidence-card p b { color: var(--ink); }
+.evidence-card code { font-family: var(--font-num); font-size: 12px; color: var(--ink); overflow-wrap: anywhere; }
+.verdict { display: inline-flex; align-items: center; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.verdict-farm { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent); }
+.verdict-marginal { background: #fdf3d7; color: #8a6d1b; }
+.verdict-skip { background: #f3e8e6; color: var(--negative); }
+.model h3 { margin-top: var(--step-2); }
+/* A focused method view (?view=method): only the method panel shows, for the method screenshot. */
+.focus-method > .evidence, .focus-method > .lede, .focus-method > .controls, .focus-method > .panel:not(#method) { display: none; }
+
 .detail h2 { margin-top: var(--step-1); }
 .detail .sub { margin-top: var(--step-1); }
 .detail-section { margin-top: var(--step-5); padding-top: var(--step-4); border-top: 1px solid var(--border); }
